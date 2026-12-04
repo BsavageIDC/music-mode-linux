@@ -8,7 +8,7 @@
 
 **[⬇ Download the latest Music Mode for Linux](../../releases/latest)**
 
-> **Status: early release (1.0).** This is a port of [Music Mode for Windows](https://github.com/BsavageIDC/music-mode). The screen, the LOCAL music player, the ad-free YouTube player and the Spotify parts were tested. The Linux-only parts were written for Linux but **not yet tested on a real Linux desktop**: the installer, now playing through MPRIS, the volume slider, the corner button, the tray icon and reading Linux browser history. If something doesn't work, please [open an issue](../../issues).
+> **Status: early release (1.0).** The screen, the LOCAL music player, the ad-free YouTube player and the Spotify parts were tested. The Linux-only parts were written for Linux but **not yet tested on a real Linux desktop**: the installer, now playing through MPRIS, the volume slider, the corner button, the tray icon and reading Linux browser history. If something doesn't work, please [open an issue](../../issues).
 
 ---
 
@@ -91,4 +91,3 @@ Music Mode is a Python app (`app/musicmode.py`) with a Qt Quick screen (`app/qml
 - The YouTube ad blocker goes against YouTube's Terms of Service. Use it at your own risk.
 - Your keyboard's media keys control Spotify and other players, but not songs played from the LOCAL tab. Use Music Mode's buttons for those.
 - If something goes wrong, check `~/.config/music-mode/error.log`, or run `music-mode --open` in a terminal to see errors.
-- Using Windows? Get [Music Mode for Windows](https://github.com/BsavageIDC/music-mode).
