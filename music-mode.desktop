@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Music Mode
+GenericName=Music Hub
+Comment=Cyberpunk full-screen music screen: Spotify, ad-free YouTube and your own music
+Exec=@BIN@/music-mode --open
+Icon=music-mode
+Terminal=false
+Categories=AudioVideo;Audio;Player;
+Keywords=music;spotify;youtube;player;
+StartupWMClass=music-mode
